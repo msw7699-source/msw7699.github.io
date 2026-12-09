@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Karla:wght@400;700&display=swap");
+ 
+:root {
+  --felt: #0f3d2e;
+  --felt-dark: #0a2a20;
+  --brass: #c9a24b;
+  --ivory: #f6f0e0;
+  --card-red: #b3202a;
+  --ink: #1b1b1b;
+}
+ 
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  margin: 0;
+  background: var(--felt);
+  color: var(--ivory);
+  font-family: "Karla", sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+ 
+/* ---------- Header ---------- */
+header {
+  background: var(--felt-dark);
+  border-bottom: 6px double var(--brass);
+  padding: 24px 20px;
+  text-align: center;
+}
+ 
+#chip {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 8px;
+}
+ 
+h1,
+h2 {
+  font-family: "Abril Fatface", serif;
+  font-weight: 400;
+  color: var(--brass);
+  line-height: 1.15;
+}
+ 
+h1 {
+  margin: 0;
+  font-size: 2.6rem;
+}
+ 
+h2 {
+  margin: 32px 0 8px;
+  font-size: 1.8rem;
+}
+ 
+/* ---------- Main (FCC flexbox requirements) ---------- */
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 32px 20px 48px;
+}
+ 
+/* The education section takes a full row, so the cards wrap beneath it */
+#education {
+  flex: 0 0 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+ 
+#intro {
+  padding: 16px 20px;
+  border-left: 6px solid var(--brass);
+  background: var(--felt-dark);
+  font-size: 1.2rem;
+}
+ 
+#education ul,
+#education ol {
+  padding-left: 28px;
+}
+ 
+#education li {
+  margin-bottom: 8px;
+}
+ 
+/* ---------- Cards ---------- */
+.card {
+  display: flex;
+  justify-content: space-between;
+  width: 200px;
+  height: 290px;
+  padding: 14px;
+  background: var(--ivory);
+  color: var(--ink);
+  border: 3px solid var(--brass);
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.5);
+  font-family: "Abril Fatface", serif;
+}
+ 
+.card.red {
+  color: var(--card-red);
+}
+ 
+.left {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.8rem;
+  line-height: 1.1;
+}
+ 
+.middle {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.7rem;
+  line-height: 1.2;
+}
+ 
+.right {
+  align-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 1.8rem;
+  line-height: 1.1;
+  transform: rotate(180deg);
+}
+ 
+.face {
+  font-size: 4rem;
+  line-height: 1;
+}
+ 
+.face-suit {
+  font-size: 3rem;
+  line-height: 1;
+}
+ 
+/* ---------- Footer ---------- */
+footer {
+  background: var(--felt-dark);
+  border-top: 6px double var(--brass);
+  padding: 16px 20px;
+  text-align: center;
+}
+ 
+footer p {
+  margin: 0;
+}
+ 
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+}

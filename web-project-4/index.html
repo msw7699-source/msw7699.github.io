@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Basics Documentation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <header>GitHub Basics</header>
+      <a class="nav-link" href="#What_is_GitHub">What is GitHub</a>
+      <a class="nav-link" href="#Why_Use_GitHub">Why Use GitHub</a>
+      <a class="nav-link" href="#Creating_a_Repository">Creating a Repository</a>
+      <a class="nav-link" href="#Managing_Your_Code">Managing Your Code</a>
+      <a class="nav-link" href="#Sharing_Your_Code">Sharing Your Code</a>
+    </nav>
+
+    <header id="page-header">
+      <h1>GitHub Basics: A Beginner's Guide</h1>
+      <p>Learn what GitHub is, why developers use it, and how to manage and share your code.</p>
+    </header>
+
+    <main id="main-doc">
+      <section class="main-section" id="What_is_GitHub">
+        <header>What is GitHub</header>
+        <p>
+          GitHub is a website that hosts Git repositories online. Git tracks the
+          changes you make to your files on your own computer, and GitHub gives
+          those projects a home on the internet where they are backed up and
+          easy to find.
+        </p>
+        <p>
+          Over 100 million developers use GitHub, from students working on their
+          first project to large companies building software used around the
+          world. Many open source projects live on GitHub too.
+        </p>
+        <p>
+          You can create a free account at
+          <a href="https://github.com/" target="_blank">github.com</a>. A free
+          account includes:
+        </p>
+        <img
+          src="github-screenshot.png"
+          alt="Screenshot of a GitHub repository page"
+          class="doc-image"
+        />
+        <ul>
+          <li>Unlimited public and private repositories.</li>
+          <li>A profile page that shows your projects and activity.</li>
+          <li>Issues and pull requests for tracking work.</li>
+        </ul>
+        <p>
+          Before you connect your computer to GitHub, check that Git is
+          installed by running <code>git --version</code> in your terminal.
+        </p>
+      </section>
+
+      <section class="main-section" id="Why_Use_GitHub">
+        <header>Why Use GitHub</header>
+        <p>
+          GitHub makes it easier to protect your work, show it to others, and
+          build projects as a team. Here are some of the main reasons people use
+          it:
+        </p>
+        <ul>
+          <li>Your code is backed up online if your computer breaks.</li>
+          <li>You can see the full history of every change.</li>
+          <li>Teammates can work on the same project at the same time.</li>
+          <li>Your profile works as a portfolio for employers.</li>
+          <li>You can contribute to open source projects.</li>
+        </ul>
+        <p>
+          For students, GitHub is also a great place to keep class projects
+          organized and show your progress over time. Every repository can
+          include a <code>README.md</code> file that explains what the project
+          does and how to run it.
+        </p>
+      </section>
+
+      <section class="main-section" id="Creating_a_Repository">
+        <header>Creating a Repository</header>
+        <p>
+          A repository, or repo, is a folder for one project. It holds your
+          files and the history of every change made to them.
+        </p>
+        <p>To create a new repository on GitHub:</p>
+        <ul>
+          <li>Click the <code>+</code> button in the top right corner.</li>
+          <li>Select <code>New repository</code>.</li>
+          <li>Give the repository a name and a short description.</li>
+          <li>Choose whether it should be public or private.</li>
+          <li>Check the box to add a README file, then click Create.</li>
+        </ul>
+        <p>
+          To download a copy of the repository to your computer, use the
+          <code>git clone</code> command with the repository's URL:
+        </p>
+        <pre><code>git clone https://github.com/username/my-project.git</code></pre>
+      </section>
+
+      <section class="main-section" id="Managing_Your_Code">
+        <header>Managing Your Code</header>
+        <p>
+          After you make changes to your files, you save them with a commit. A
+          commit is a snapshot of your project with a short message describing
+          what changed.
+        </p>
+        <pre><code>git status
+git add index.html
+git commit -m "Add homepage layout"</code></pre>
+        <p>
+          Branches let you work on a new feature without changing the main
+          version of your project. When the feature is ready, you merge it
+          back in.
+        </p>
+        <pre><code>git switch -c new-feature
+git switch main
+git merge new-feature</code></pre>
+        <p>These commands help you keep track of your work:</p>
+        <ul>
+          <li><code>git status</code> shows which files have changed.</li>
+          <li><code>git log</code> lists your past commits.</li>
+          <li><code>git diff</code> shows the exact lines that changed.</li>
+        </ul>
+        <p>
+          GitHub also includes Issues, which you can use as a to-do list for
+          bugs and ideas in your project.
+        </p>
+      </section>
+
+      <section class="main-section" id="Sharing_Your_Code">
+        <header>Sharing Your Code</header>
+        <p>
+          To send your commits from your computer to GitHub, use
+          <code>git push</code>. To download changes that someone else made,
+          use <code>git pull</code>.
+        </p>
+        <pre><code>git push origin main
+git pull origin main</code></pre>
+        <p>
+          When working with a team, you suggest changes with a pull request. A
+          pull request lets others review your code before it is merged into
+          the main branch.
+        </p>
+        <ul>
+          <li>Push your branch to GitHub.</li>
+          <li>Open a pull request and describe your changes.</li>
+          <li>Teammates review the code and leave comments.</li>
+          <li>Once approved, the pull request is merged.</li>
+        </ul>
+        <p>
+          You can also publish a website for free straight from a repository
+          using GitHub Pages.
+        </p>
+      </section>
+    </main>
+
+    <footer id="page-footer">
+      <p>Matthew Wells &middot; COSW 20 &middot; Fall 2026</p>
+    </footer>
+  </body>
+</html>

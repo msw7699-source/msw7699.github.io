@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap');
+
+:root {
+  --bg: #fdfaf6;
+  --sidebar: #1f2328;
+  --sidebar-hover: #2d333b;
+  --accent: #2da44e;
+  --text: #24292f;
+  --muted: #57606a;
+  --code-bg: #2d333b;
+  --code-text: #f6f8fa;
+  --border: #e4ddd3;
+  --heading-font: "Space Grotesk", sans-serif;
+  --body-font: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  min-height: 100vh;
+  font-family: var(--body-font);
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 270px;
+  height: 100vh;
+  overflow-y: auto;
+  display: grid;
+  grid-auto-rows: max-content;
+  background-color: var(--sidebar);
+  border-right: 4px solid var(--accent);
+}
+
+#navbar header {
+  font-family: var(--heading-font);
+  padding: 1.5rem 1.25rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+  border-bottom: 1px solid #444c56;
+}
+
+#navbar header::before {
+  content: "◆ ";
+  color: var(--accent);
+}
+
+.nav-link {
+  display: block;
+  padding: 0.9rem 1.25rem;
+  color: #c9d1d9;
+  text-decoration: none;
+  border-bottom: 1px solid #30363d;
+  border-left: 4px solid transparent;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  background-color: var(--sidebar-hover);
+  border-left-color: var(--accent);
+  color: #fff;
+}
+
+#page-header,
+#main-doc,
+#page-footer {
+  grid-column: 2;
+}
+
+#page-header {
+  padding: 2.5rem 3rem 0;
+  max-width: 900px;
+}
+
+#page-header h1 {
+  font-family: var(--heading-font);
+  font-size: 2.4rem;
+  line-height: 1.2;
+  color: var(--sidebar);
+  margin-bottom: 0.5rem;
+}
+
+#page-header p {
+  color: var(--muted);
+  font-size: 1.1rem;
+  padding-bottom: 1rem;
+  border-bottom: 3px solid var(--accent);
+}
+
+.doc-image {
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+#page-footer {
+  padding: 1.5rem 3rem;
+  max-width: 900px;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+
+#main-doc {
+  display: grid;
+  gap: 2rem;
+  padding: 2rem 3rem 3rem;
+  max-width: 900px;
+}
+
+.main-section {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1.75rem 2rem;
+  background-color: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  scroll-margin-top: 1.5rem;
+}
+
+.main-section header {
+  font-family: var(--heading-font);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--accent);
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.main-section p {
+  color: var(--text);
+}
+
+.main-section ul {
+  padding-left: 1.5rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.main-section li::marker {
+  color: var(--accent);
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.92em;
+  background-color: #eaf5ec;
+  color: #1a7f37;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+pre {
+  background-color: var(--code-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+}
+
+pre code {
+  background: none;
+  color: var(--code-text);
+  padding: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  body {
+    grid-template-columns: 1fr;
+  }
+
+  #navbar {
+    position: static;
+    width: auto;
+    height: auto;
+    border-right: none;
+    border-bottom: 4px solid var(--accent);
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #navbar header {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+
+  .nav-link {
+    text-align: center;
+    border-left: none;
+    border-right: 1px solid #30363d;
+  }
+
+  #page-header,
+  #main-doc,
+  #page-footer {
+    grid-column: 1;
+  }
+
+  #page-header {
+    padding: 1.5rem 1rem 0;
+  }
+
+  #page-header h1 {
+    font-size: 1.8rem;
+  }
+
+  #page-footer {
+    padding: 1.25rem 1rem;
+  }
+
+  #main-doc {
+    padding: 1.5rem 1rem 3rem;
+  }
+
+  .main-section {
+    padding: 1.25rem;
+  }
+
+  .main-section header {
+    font-size: 1.45rem;
+  }
+}
+
+@media (max-width: 420px) {
+  #navbar {
+    grid-template-columns: 1fr;
+  }
+}

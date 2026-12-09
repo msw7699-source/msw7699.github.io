@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blackjack: Beat the Dealer to 21</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <img
+        id="chip"
+        src="chip.svg"
+        alt="A red casino chip with a spade in the center"
+      />
+      <h1>Blackjack: Beat the Dealer to 21</h1>
+    </header>
+ 
+    <main id="playing-cards">
+      <section id="education">
+        <p id="intro">
+          Blackjack is the most popular card game in the casino, and the math
+          behind it is simple enough to learn in five minutes. Read this page
+          to find out what the goal is, how a round plays out, and how each
+          card is counted. At the bottom you will see a sample hand dealt out
+          card by card.
+        </p>
+ 
+        <h2>What is Blackjack?</h2>
+        <p>
+          Blackjack is a one-against-the-dealer game played with a standard
+          52-card deck. You are not playing against the other people at the
+          table. Your only goal is to build a hand worth more than the
+          dealer's without going over 21. Go over 21 and you "bust," which is
+          an automatic loss.
+        </p>
+ 
+        <h2>How the cards are used</h2>
+        <p>Every card has a point value:</p>
+        <ul>
+          <li>Number cards 2 through 10 are worth their face value.</li>
+          <li>Jacks, Queens, and Kings are each worth 10.</li>
+          <li>
+            An Ace is worth 11, or 1 if counting it as 11 would put you over
+            21.
+          </li>
+        </ul>
+ 
+        <h2>How to play a round</h2>
+        <ol>
+          <li>Place your bet.</li>
+          <li>
+            You and the dealer each get two cards. You see both of yours and
+            only one of the dealer's.
+          </li>
+          <li>
+            <strong>Hit</strong> to take another card, or
+            <strong>stand</strong> to keep what you have.
+          </li>
+          <li>
+            Once you stand, the dealer reveals the second card and must keep
+            drawing until reaching 17 or higher.
+          </li>
+          <li>
+            The higher hand under 22 wins. An Ace plus a 10-value card on
+            your first two cards is a "blackjack" and usually pays 3 to 2.
+          </li>
+        </ol>
+ 
+        <h2>A sample hand</h2>
+        <p>
+          The three cards below are a King (10), a 7, and a 4. They add up to
+          21, which is the best total you can have without a natural
+          blackjack.
+        </p>
+      </section>
+ 
+      <div class="card">
+        <div class="left">
+          <span>K</span>
+          <span>&spades;</span>
+        </div>
+        <div class="middle">
+          <span class="face">K</span>
+          <span class="face-suit">&spades;</span>
+        </div>
+        <div class="right">
+          <span>K</span>
+          <span>&spades;</span>
+        </div>
+      </div>
+ 
+      <div class="card red">
+        <div class="left">
+          <span>7</span>
+          <span>&hearts;</span>
+        </div>
+        <div class="middle">
+          <span>&hearts;</span>
+          <span>&hearts;</span>
+          <span>&hearts;</span>
+          <span>&hearts;</span>
+          <span>&hearts;</span>
+          <span>&hearts;</span>
+          <span>&hearts;</span>
+        </div>
+        <div class="right">
+          <span>7</span>
+          <span>&hearts;</span>
+        </div>
+      </div>
+ 
+      <div class="card red">
+        <div class="left">
+          <span>4</span>
+          <span>&diams;</span>
+        </div>
+        <div class="middle">
+          <span>&diams;</span>
+          <span>&diams;</span>
+          <span>&diams;</span>
+          <span>&diams;</span>
+        </div>
+        <div class="right">
+          <span>4</span>
+          <span>&diams;</span>
+        </div>
+      </div>
+    </main>
+ 
+    <footer>
+      <p>Matthew Wells &bull; COSW 20 &bull; Fall 2026</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nightjar | The Sunrise Lamp</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header id="header">
+    <a class="brand" href="#hero">
+      <img
+        id="header-img"
+        src="https://api.iconify.design/mdi/weather-sunset-up.svg?color=%23ffb347"
+        alt="Nightjar logo: a sun rising over the horizon"
+      />
+      <span class="brand-name">Nightjar</span>
+    </a>
+    <nav id="nav-bar">
+      <a class="nav-link" href="#products">Lamps</a>
+      <a class="nav-link" href="#features">Why Nightjar</a>
+      <a class="nav-link" href="#demo">Watch</a>
+      <a class="nav-link" href="#signup">Sign up</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <p class="eyebrow">Wake up without the alarm-clock jolt</p>
+      <h1>Sunrise, on your schedule.</h1>
+      <p class="lede">
+        Nightjar is a bedside lamp that slowly fills your room with warm light for 30 minutes
+        before your alarm. Your body wakes up the way it was built to: with the sun, even on
+        dark winter mornings.
+      </p>
+      <a class="btn btn-light" href="#products">Find your lamp</a>
+    </section>
+
+    <section id="products">
+      <h2>Pick your Nightjar</h2>
+      <p class="section-sub">Three lamps, one goal: mornings that don't feel like a fire drill.</p>
+      <ul class="product-list">
+        <li class="product">
+          <img src="nightjar-mini.svg" alt="Nightjar Mini, a small round lamp glowing amber" />
+          <h3>Nightjar Mini</h3>
+          <p>
+            A palm-sized sunrise for dorm rooms, nightstands and travel bags. It runs on USB-C,
+            has three color modes and a 20-minute sunrise. <strong>$49</strong>, and
+            <strong>15% off</strong> for students with a .edu email.
+          </p>
+        </li>
+        <li class="product featured">
+          <span class="badge">Most popular</span>
+          <img src="nightjar-classic.svg" alt="Nightjar Classic, a larger lamp with a bright sunrise glow" />
+          <h3>Nightjar Classic</h3>
+          <p>
+            Our full-size lamp with a 30-minute sunrise, a sunset wind-down mode, 12 built-in
+            soundscapes and scheduling from the app. <strong>$89</strong>, with
+            <strong>free shipping</strong> on every order.
+          </p>
+        </li>
+        <li class="product">
+          <img src="nightjar-duo.svg" alt="Nightjar Duo, two synced lamps side by side" />
+          <h3>Nightjar Duo</h3>
+          <p>
+            Two synced lamps for couples on different schedules. Each side wakes up at its own
+            time, so one alarm never wakes you both. <strong>$149</strong> for the pair, which
+            saves <strong>$29</strong> over buying two Classics.
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="features">
+      <h2>Why people switch to Nightjar</h2>
+      <ul class="feature-list">
+        <li class="feature">
+          <span class="icon" aria-hidden="true">☀</span>
+          <h3>Light that feels like dawn</h3>
+          <p>The glow shifts from deep red to bright daylight, the same way a real sunrise does.</p>
+        </li>
+        <li class="feature">
+          <span class="icon" aria-hidden="true">☾</span>
+          <h3>Better nights, too</h3>
+          <p>Sunset mode dims to a soft amber glow at bedtime to help you wind down without a screen.</p>
+        </li>
+        <li class="feature">
+          <span class="icon" aria-hidden="true">✓</span>
+          <h3>30-night trial</h3>
+          <p>Sleep with it for a month. If your mornings aren't better, send it back for a full refund.</p>
+        </li>
+        <li class="feature">
+          <span class="icon" aria-hidden="true">⚡</span>
+          <h3>No subscription, ever</h3>
+          <p>Every feature and soundscape is included. You buy the lamp once and it's yours.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="demo">
+      <h2>The light it recreates</h2>
+      <p class="section-sub">A real sunrise, sped up. This is the glow Nightjar brings into your bedroom.</p>
+      <figure class="video-frame">
+        <iframe
+          id="video"
+          src="https://www.youtube.com/embed/jWZ23VZ3Wcg"
+          title="Sunrise timelapse: the light Nightjar recreates"
+          frameborder="0"
+          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </figure>
+    </section>
+
+    <section id="signup">
+      <h2>Get first dibs</h2>
+      <p class="section-sub">
+        The next batch ships in January. Join the list and we'll email you once, with a
+        10% early-bird code, when it's ready.
+      </p>
+      <form id="form" action="https://www.freecodecamp.org/email-submit">
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="Enter your email address"
+          required
+        />
+        <input id="submit" type="submit" value="Notify me" />
+      </form>
+      <p class="fine-print">No spam. Unsubscribe anytime.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nightjar Light Co., a fictional company created for a class project.</p>
+    <p>Built by Matthew Wells · COSW 20 · Fall 2026</p>
+    <p class="ai-note">
+      I used AI (Claude) to help me come up with the product idea for this page as well as the svg's.
+    </p>
+  </footer>
+</body>
+</html>
