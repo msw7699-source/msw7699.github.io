@@ -57,6 +57,10 @@ main h2 {
     border-bottom: 3px solid var(--accent-color);
 }
 
+ul + h2 {
+    margin-top: 50px;
+}
+
 ul {
     list-style: none;
     display: flex;
@@ -92,6 +96,19 @@ li a:hover {
     color: var(--accent-color);
 }
 
+ul + h2 + ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+ul + h2 + ul li {
+    border-left-color: var(--primary-color);
+}
+
+ul + h2 + ul li a {
+    margin-bottom: 0;
+}
+
 @media (max-width: 600px) {
     header {
         padding: 40px 15px;
@@ -107,5 +124,9 @@ li a:hover {
 
     li {
         padding: 18px;
+    }
+
+    ul + h2 + ul {
+        grid-template-columns: 1fr;
     }
 }
