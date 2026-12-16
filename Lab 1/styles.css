@@ -1,0 +1,25 @@
+footer {
+  font-family: "Oswald", sans-serif;
+  border-top: 1px solid black;
+  padding-top: 20px;
+  text-align: center;
+}
+body {
+  font-family: "Roboto Slab", serif;
+  font-size: 1em;
+  color: black;
+  margin-left: 20px;
+  margin-right: 5px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  background-color: grey;
+}
+h1 {
+  color: blue;
+}
+.img {
+  float: right;
+  width: 500px;
+  margin: 0 0 0px 0px;
+  border-radius: 4px;
+}

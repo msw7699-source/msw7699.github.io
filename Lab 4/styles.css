@@ -1,0 +1,123 @@
+/* Mask and Mayhem: mobile-first responsive lab
+   Palette: bg #0e1a16 | text #f2efe6 | accent 1 (pumpkin) #ff9a3c | accent 2 (slime) #9be564 */
+   * { box-sizing: border-box; }
+ 
+   /* ---------- MOBILE FIRST DESIGN: these default styles are for phones ---------- */
+    
+   /* Task 1: Define base page styles */
+   body {
+     margin: 0;
+     background: #0e1a16;
+     color: #f2efe6;
+     font-family: "Karla", sans-serif;
+     font-size: 1.05rem;
+     line-height: 1.6;
+   }
+   img { max-width: 100%; height: auto; display: block; }
+   a:focus-visible { outline: 3px solid #f2efe6; outline-offset: 2px; }
+    
+   /* Task 2: Style the header and its big image */
+   .hero {
+     width: 100%;
+     height: 200px;
+     object-fit: cover;
+   }
+   .brand { padding: 1rem; text-align: center; }
+   .brand h1 {
+     font-family: "Butcherman", cursive;  
+     font-size: 2.6rem;
+     line-height: 1.1;
+     color: #ff9a3c;
+     margin: 0 0 0.5rem;
+   }
+   .brand p { margin: 0 0 0.75rem; }
+    
+   /* Task 3: Style the nav boxes, stacked */
+   .nav {
+     list-style: none;
+     margin: 0;
+     padding: 0 1rem;
+     display: flex;
+     flex-direction: column;
+     gap: 0.75rem;
+   }
+   .nav li { flex: 1; }
+   .nav a {
+     display: block;
+     padding: 0.9rem;
+     text-align: center;
+     text-decoration: none;
+     font-weight: 700;
+     color: #ff9a3c;
+     border: 1px solid #9be564;
+     border-radius: 6px;
+   }
+   .nav a:hover {
+     background: #ff9a3c;
+     color: #0e1a16;
+   }
+    
+   /* Task 4: Style the three article boxes */
+   main {
+     display: flex;
+     flex-direction: column;
+     gap: 1rem;
+     padding: 1rem;
+   }
+   .card {
+     border: 1px solid #9be564;
+     border-radius: 6px;
+     padding: 1rem 1.25rem;
+   }
+   .card img {
+     width: 100%;
+     border-radius: 4px;
+     margin-bottom: 0.75rem;
+   }
+   .card h2 { margin: 0 0 0.5rem; color: #9be564; }
+   .card p { margin: 0 0 0.75rem; }
+   .card:hover { background: #9be564; color: #0e1a16; }
+   .card:hover h2 { color: #0e1a16; }
+    
+   /* Task 5: Style the footer */
+   .site-footer {
+     margin: 0 1rem;
+     padding: 1rem 0;
+     border-top: 1px solid #9be564;
+     text-align: center;
+     font-size: 0.95rem;
+   }
+   .site-footer p { margin: 0.4rem 0; }
+    
+   /* ---------- TABLET: 600px and wider ---------- */
+    
+   /* Task 6: Style tablet media query */
+   @media (min-width: 600px) {
+     .hero { height: 260px; }
+     .brand h1 { font-size: 3.5rem; }
+    
+     .nav { flex-direction: row; }    
+    
+     main {
+       flex-direction: row;
+       flex-wrap: wrap;                 
+     }
+     .card { flex: 1 1 calc(50% - 0.5rem); }
+   }
+    
+   /* Task 7: Style desktop media query */
+   @media (min-width: 960px) {
+     .site-header,
+     .nav,
+     main,
+     .site-footer {
+       max-width: 1100px;                
+       margin-right: auto;
+     }
+     .hero { height: 380px; }             
+     .brand h1 { font-size: 4.5rem; }
+    
+     main { flex-wrap: nowrap; }          
+     .card { flex: 1 1 0; min-width: 0; }
+   }
+    
