@@ -57,8 +57,16 @@ main h2 {
     border-bottom: 3px solid var(--accent-color);
 }
 
-ul + h2 {
+section + section {
     margin-top: 50px;
+}
+
+.about p {
+    background-color: var(--card-color);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    color: var(--muted-text);
 }
 
 ul {
@@ -96,17 +104,26 @@ li a:hover {
     color: var(--accent-color);
 }
 
-ul + h2 + ul {
+.lab-list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
 }
 
-ul + h2 + ul li {
+.lab-list li {
     border-left-color: var(--primary-color);
 }
 
-ul + h2 + ul li a {
+.lab-list li a {
     margin-bottom: 0;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+    border-top: 5px solid var(--accent-color);
+    font-size: 0.95rem;
 }
 
 @media (max-width: 600px) {
@@ -126,7 +143,7 @@ ul + h2 + ul li a {
         padding: 18px;
     }
 
-    ul + h2 + ul {
+    .lab-list {
         grid-template-columns: 1fr;
     }
 }
